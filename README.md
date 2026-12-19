@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="terminal.svg" alt="Kali terminal: whoami 0xweird0. reverse engineering, android kernels, weird tools for ai agents. legends: bobby fischer, levi rozman, V, loki, 0xweird0. currently working on bringing my projects online." width="100%">
+<img src="terminal.svg" alt="Kali terminal: whoami 0xweird0. reverse engineering, android kernels, weird tools for ai agents. currently working on bringing my projects online." width="100%">
 
 </div>
 
