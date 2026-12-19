@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="terminal-3.svg" alt="Kali terminal: whoami 0xweird0. reverse engineering, android kernels, weird tools for ai agents. currently working on bringing my projects online." width="100%">
+<img src="terminal-4.svg" alt="Kali terminal: whoami 0xweird0. reverse engineering, android kernels, weird tools for ai agents. currently working on bringing my projects online." width="100%">
 
 </div>
 
