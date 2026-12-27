@@ -1,32 +1,36 @@
 <div align="center">
 
-<img src="banner.svg" alt="0xweird0. grub> boot. Loading Linux 7.1.5+kali-amd64. 0xweird0: projects coming online" width="100%">
+<img src="terminal.svg" alt="Kali terminal: reverse engineering, android kernels, weird tools for ai agents. Status: projects online, breaking the next thing." width="100%">
 
 </div>
 
-<div align="center">
-
-<img src="terminal-5.svg" alt="Kali terminal: whoami 0xweird0. reverse engineering, android kernels, weird tools for ai agents. currently working on bringing my projects online." width="100%">
-
-</div>
+## `~/projects`
 
 <table align="center">
 <tr>
-<td align="center" width="50%">
-<img src="fischer.jpg" alt="Bobby Fischer sitting on the floor against a wall in an empty room" width="100%"><br>
-<sub><b>bobby fischer</b> · elo 2785 · "i hate chess"</sub>
+<td width="50%" valign="top">
+<a href="https://github.com/0xweird0/sm-t585-linux"><img src="card-tablet.webp" alt="Two tablets: one shows Debian and Ubuntu, the other installs a distro from the boot menu" width="100%"></a>
+
+### 🐧 [sm-t585-linux](https://github.com/0xweird0/sm-t585-linux)
+
+Samsung left this 2016 tablet on kernel 3.18. I ported Linux 7.3 to it, with a boot menu you can tap and an installer.
+
+<sub>Its GPU needed help too: <a href="https://github.com/0xweird0/mesa-t830-fix">mesa-t830-fix</a></sub>
+
 </td>
-<td align="center" width="50%">
-<img src="bed.jpg" alt="a person sitting on a bed in front of a window with stuffed animals behind them" width="100%"><br>
-<sub><b>0xweird0</b> · 200 billion tokens · "i miss my brain"</sub>
+<td width="50%" valign="top">
+<a href="https://github.com/0xweird0/ghosthand"><img src="card-ghosthand.webp" alt="An AI agent plays chess.com through Ghosthand with a visible cursor" width="100%"></a>
+
+### 👻 [ghosthand](https://github.com/0xweird0/ghosthand)
+
+Give your AI agent eyes and a visible hand in your browser. Chrome and Firefox, one MCP server, 100% local.
+
+<sub>In the picture: an AI playing chess.com. Idle time is cut.</sub>
+
 </td>
 </tr>
 </table>
 
-## 👻 ghosthand
+## `/etc`
 
-Give your AI agent eyes and a visible hand in your browser. A Chromium extension plus a small local MCP bridge. Works with Claude Code and OpenCode.
-
-[**github.com/0xweird0/ghosthand →**](https://github.com/0xweird0/ghosthand)
-
-<img src="https://raw.githubusercontent.com/0xweird0/ghosthand/main/docs/demo-chess.gif" alt="Claude Haiku plays chess.com through Ghosthand with a visible cursor" width="600">
+<img src="meme.jpg" alt="Left: Bobby Fischer sits on the floor against a wall. Elo 2785, I hate chess. Right: 0xweird0, a girl in a bear suit sits on a bed in front of a window full of stuffed animals. 200 billion tokens, I miss my brain." width="100%">
