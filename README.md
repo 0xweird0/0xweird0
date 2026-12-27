@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="terminal.svg" alt="Kali terminal: reverse engineering, android kernels, weird tools for ai agents. Status: projects online, breaking the next thing." width="100%">
+<img src="terminal.svg" alt="Kali terminal: reverse engineering, kernels, weird tools for ai agents. Status: projects online, breaking the next thing." width="100%">
 
 </div>
 
